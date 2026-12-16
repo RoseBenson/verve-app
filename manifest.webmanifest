@@ -1,0 +1,16 @@
+{
+  "name": "Verve",
+  "short_name": "Verve",
+  "description": "A creator's studio: plan content, pin ideas, style looks, keep recipes and a food diary.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f3ef",
+  "theme_color": "#f6f3ef",
+  "icons": [
+    { "src": "src/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "src/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "src/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
